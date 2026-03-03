@@ -1,0 +1,36 @@
+# Зависимости
+node_modules/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+web-build/
+dist/
+
+# Сборки и отладочные файлы
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+*.tsbuildinfo
+
+# Секреты и окружение (никогда не коммитить)
+.env
+.env.local
+.env.*.local
+server/.env
+
+# Логи и кэш
+*.log
+.npm
+.cache
+
+# ОС и IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo

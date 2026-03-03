@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Good Fish",
+    "slug": "sushibar-mvp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/logo.png",
+    "splash": {
+      "image": "./assets/splash-white.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "icon": "./assets/logo.png",
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sushibar.mvp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.sushibar.mvp"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ],
+    "scheme": "sushibar"
+  }
+}
